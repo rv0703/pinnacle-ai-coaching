@@ -1,0 +1,14 @@
+/*
+ * App-level styles.
+ * Global design system is in index.css.
+ * Component-specific styles live here only if they cannot be expressed in Tailwind.
+ */
+
+/* Recharts tooltip overrides */
+.recharts-tooltip-wrapper .recharts-default-tooltip {
+  background-color: #1e293b !important;
+  border: 1px solid rgba(100, 116, 139, 0.3) !important;
+  border-radius: 0.75rem !important;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.4) !important;
+  font-family: 'Inter', sans-serif !important;
+}
